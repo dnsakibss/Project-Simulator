@@ -1,7 +1,7 @@
-# 🛠️ Project Simulator — CivicLens
+# 🛠️ Project Simulator - CivicLens
 ### Software Engineering Academic Project | AIUB
 
-A complete **Software Engineering documentation project** for **CivicLens** — a civic complaint management system. This repository contains all formal SE artifacts including system diagrams, product requirements, test cases, and feature documentation following the **Software Development Lifecycle (SDLC)**.
+A complete **Software Engineering documentation project** for **CivicLens** -a civic complaint management system. This repository contains all formal SE artifacts including system diagrams, product requirements, test cases, and feature documentation following the **Software Development Lifecycle (SDLC)**.
 
 ---
 
